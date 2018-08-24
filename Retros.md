@@ -32,8 +32,8 @@ Scope creep/loss of focus:
 * Loosing focus to needlessly complex functions, linting rules
 
 Experiments:
-ICEBOX things your see that you want to do but is OUT OF SCOPE (Della, and also team)
-Ask ourselves "do we need this" re: complex stuff; bring it up in standup to seek help and engage the team in conversation. (team)
-We will book biweekly grooming to be done remotely every thursday (Pizza Chat)
+1. ICEBOX things your see that you want to do but is OUT OF SCOPE (Della, and also team)
+1. Ask ourselves "do we need this" re: complex stuff; bring it up in standup to seek help and engage the team in conversation. (team)
+1. We will book biweekly grooming to be done remotely every thursday (Pizza Chat)
 
 ***
