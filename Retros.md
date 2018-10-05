@@ -3,7 +3,27 @@
 ***
 NEXT RETRO GOES BELOW
 ***
+## Thursday October 4
 
+Propels us:
+🍕 🐱 
+Stories moving
+Iteration moving faster
+Everyone is getting more context
+Lots of volunteers
+Having people available to help get unstuck
+
+Anchors us:
+🍕 🐱 should work here
+Lack of experience with redux and react js
+Lack of readme
+Work projects taking up time
+Volunteer hours are hard
+Not clearly communicated urgency
+
+Experiments
+1. In the first half of our grooming On Thurs Oct 11 we will discuss our onboarding strategy. The outcome will be populating our wiki with helpful stuff. And maybe a readme?
+2. We will also have our backlog sorted by priority and begin estimating complexity with t-shirt sizes.
 ***
 
 ## Thursday August 23
